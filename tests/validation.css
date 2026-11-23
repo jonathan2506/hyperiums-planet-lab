@@ -1,0 +1,11 @@
+.qa { max-width: 1100px; padding: 24px; margin: auto; }
+.qa section { margin: 32px 0; }
+.qa h2 { font-size: 18px; }
+.qa p { font-size: 13px; color: #94a3b8; }
+.qa .result { color: #e2e8f0; }
+.comparison { display: flex; gap: 24px; flex-wrap: wrap; }
+.reference-view, .adapted-view { width: 478.4px; height: 288px; }
+.reference-view > div { width: 100%; height: 288px; border-radius: 8px; overflow: hidden; background: rgb(0 0 0 / 40%); border: 1px solid #1e2640; position: relative; }
+.reference-view > div > div:last-child { width: 100%; height: 100%; }
+.qa button { border: 1px solid #334155; border-radius: 6px; padding: 8px 12px; background: #111827; color: #e2e8f0; cursor: pointer; }
+.qa button:disabled { opacity: .5; }

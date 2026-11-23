@@ -1,0 +1,1 @@
+function eu(e){return .4+(Math.min(4,Math.max(1,Number(e)||4))-1)*.6/3}

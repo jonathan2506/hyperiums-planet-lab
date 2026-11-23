@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-16",
+  "version": 2,
+  "supersedes": "concept-spec-v1.json",
+  "status": "Revised concept boards only. No renderer or runtime texture changes.",
+  "method": "Built-in image_gen edits of v1 reference images; ImageMagick downsampling to 768x512 and 384x256 for review. Downsampled images demonstrate composition/readability only, not the result of actual 512x256 UV textures or a performance benchmark.",
+  "prompts": {
+    "identity": "Use case: stylized-concept. Edit the attached concept board for a lightweight real-time 3D strategy game. Preserve its three-column layout, text labels verbatim, palette, planet size relationships, white sunlight upper-left and approximately one third visible disk on right in darkness. Black background. This revision is a small game viewport art target, not cinematic key art. Each globe must read clearly at about 240-280 pixels diameter.\nCRITICAL CHANGE 1 — orbital surface: remove ALL visible sculpted mountain ranges, craggy cliffs, terrain facets, giant craters, relief shading, valleys with walls, close-up landscape details. The globe is a perfectly smooth sphere. Surface features appear exclusively as broad flat top-down albedo regions: softly mottled contiguous landmasses, simple coastlines, broad desert/vegetation patches. Use low-frequency color information with restrained edge softness as if mapping an economical 512x256 color texture onto a smooth sphere. No bump map or normal map appearance. Avoid fine terrain grain and painted brushstroke detail. Natural modest contrast; retain roundness from global lighting only.\nCRITICAL CHANGE 2 — emission: completely remove every spider-web line, spoke, starburst, ray, straight road, geometric triangle, connected network diagram and bright pinprick star. Replace with chaotic ORGANIC CLUMPS of dim warm amber/ivory light: irregular mottled blotches, uneven granular patches with dark holes, asymmetric scatter of small uneven fragments grouped in a few larger regions on nightside LAND. Absolutely no visible connecting lines. Not stars or isolated luminous beads. Settlements should look like irregular low-resolution occupancy masks with soft edges, barely any bloom and varied local density; not a uniform spray of dots. Distribute asymmetrically. Fade emissions fully off on dayside and preserve dark water.\nCRITICAL CHANGE 3 — ice/clouds: enlarge polar ice into clearly legible substantial white/off-white solid contiguous caps with irregular edges, visibly attached to ground, approximately top 12-18% of globe height with type variation. Show a smaller southern cap when visible. Clouds are a few broad soft broken off-white swaths with simple feathered edges, not high-frequency filigree. Thin subtle atmosphere rim, no neon glow.\nVisual language: restrained naturalistic realtime game render, smooth sphere with simple low-resolution mapped surface; retain accepted color palette. NOT pixel art, not faceted low poly geometry, not photorealistic high-resolution terrain. No added objects or text.\nFor this identity board retain MINERO medium size rust-orange dry mineral surface with broad ochre/charcoal variation and very sparse clouds; TECHNO smallest size muted indigo/blue-violet land-dominated surface with limited dark inland seas and some broad clouds; AGRO largest green/olive land with teal oceans and somewhat more clouds. Keep recognizable three color families. Each globe has several irregular night settlement patches at moderate population. Remove the enormous mountains visible in the reference entirely.",
+    "population": "Use case: stylized-concept. Edit the attached concept board for a lightweight real-time 3D strategy game. Preserve its three-column layout, text labels verbatim, palette, planet size relationships, white sunlight upper-left and approximately one third visible disk on right in darkness. Black background. This revision is a small game viewport art target, not cinematic key art. Each globe must read clearly at about 240-280 pixels diameter.\nCRITICAL CHANGE 1 — orbital surface: remove ALL visible sculpted mountain ranges, craggy cliffs, terrain facets, giant craters, relief shading, valleys with walls, close-up landscape details. The globe is a perfectly smooth sphere. Surface features appear exclusively as broad flat top-down albedo regions: softly mottled contiguous landmasses, simple coastlines, broad desert/vegetation patches. Use low-frequency color information with restrained edge softness as if mapping an economical 512x256 color texture onto a smooth sphere. No bump map or normal map appearance. Avoid fine terrain grain and painted brushstroke detail. Natural modest contrast; retain roundness from global lighting only.\nCRITICAL CHANGE 2 — emission: completely remove every spider-web line, spoke, starburst, ray, straight road, geometric triangle, connected network diagram and bright pinprick star. Replace with chaotic ORGANIC CLUMPS of dim warm amber/ivory light: irregular mottled blotches, uneven granular patches with dark holes, asymmetric scatter of small uneven fragments grouped in a few larger regions on nightside LAND. Absolutely no visible connecting lines. Not stars or isolated luminous beads. Settlements should look like irregular low-resolution occupancy masks with soft edges, barely any bloom and varied local density; not a uniform spray of dots. Distribute asymmetrically. Fade emissions fully off on dayside and preserve dark water.\nCRITICAL CHANGE 3 — ice/clouds: enlarge polar ice into clearly legible substantial white/off-white solid contiguous caps with irregular edges, visibly attached to ground, approximately top 12-18% of globe height with type variation. Show a smaller southern cap when visible. Clouds are a few broad soft broken off-white swaths with simple feathered edges, not high-frequency filigree. Thin subtle atmosphere rim, no neon glow.\nVisual language: restrained naturalistic realtime game render, smooth sphere with simple low-resolution mapped surface; retain accepted color palette. NOT pixel art, not faceted low poly geometry, not photorealistic high-resolution terrain. No added objects or text.\nFor this population board preserve the repeated Agro planet geography and same orientation, same ice cap and same clouds for all three globes. Only city occupancy changes across LOW POPULATION, MEDIUM POPULATION, HIGH POPULATION: low has a few tiny irregular light patches; medium expands these into more numerous ragged patches; high expands the same areas into substantial patchy mottled luminous urban regions with dark gaps, NEVER connected via line drawings. Growth should be obvious in occupied area with similar local brightness, and lights only on dark side. Maintain green agricultural identity even at high population."
+  },
+  "outputs": [
+    "planet-identities-v2.png",
+    "agro-population-v2.png",
+    "planet-identities-v2-small.png",
+    "agro-population-v2-small.png"
+  ],
+  "sourceImages": {
+    "identity": "/home/kenji/.codex/generated_images/01a1e3ba-a611-7201-8214-3de9bd13a288/exec-9bf7ad53-71fe-4f9c-829f-ff8f857928ef.png",
+    "population": "/home/kenji/.codex/generated_images/01a1e3ba-a611-7201-8214-3de9bd13a288/exec-8047044b-4657-4908-a12e-5f91da414c97.png"
+  },
+  "confirmedConstraints": {
+    "surface": "Smooth sphere, flat orbital albedo patterns; no exaggerated mountain relief, giant crater walls, detailed landscape texture or faceted geometry.",
+    "palette": "Retain warm rust Minero, blue-violet Techno, green/teal Agro.",
+    "ice": "Larger clearly readable irregular solid polar caps; independent coverage control.",
+    "cities": "Chaotic clustered occupancy with dark holes, uneven density and irregular edges. No spokes, starbursts, geometric webs or explicit connecting road lines. Grow stable occupancy with population; avoid diffuse uniform glow.",
+    "clouds": "Broad broken swaths with economical shape variation; avoid detailed filigree."
+  },
+  "observedRuntime": {
+    "surfaceTexture": [
+      512,
+      256
+    ],
+    "desktopViewportHeightCssPx": 288,
+    "otherPresetHeights": [
+      64,
+      96,
+      112,
+      144
+    ],
+    "dpr": "Up to 2 for lg; CSS size is not framebuffer resolution."
+  },
+  "proposedBudget": {
+    "surface": "Keep existing 512x256 starting resolution.",
+    "cloudMask": "Shared 256x128 starting resolution, coverage/warp/drift parameters.",
+    "cityMask": "256x128 starting resolution, shared pattern vocabulary and per-world land masking; test whether sparse lights remain readable before locking.",
+    "ice": "Procedural latitude/seed mask rather than separate high-resolution texture.",
+    "geometry": "Smooth sphere, no added terrain displacement or mountain normal map.",
+    "validation": "Test actual UV maps at target viewports and profile GPU cost; board downsampling is not equivalent to sampling an equirectangular map."
+  },
+  "visualReview": "At 768x512 the globe diameters are roughly 210-280 pixels; 384x256 boards provide roughly 105-140 pixel globe checks. Smooth surfaces, larger caps and broad color identities survive. Population stages remain distinguishable. Generated emission is still somewhat soft and has some residual cellular structure; final city masks should use irregular broken luminous coverage without star shapes."
+}

@@ -1,0 +1,63 @@
+{
+  "date": "2026-11-16",
+  "status": "Concept exploration only; renderer unchanged; not production texture maps",
+  "generation": "Built-in image_gen tool; references researched online and described verbally in prompts; no reference pixels supplied.",
+  "prompts": {
+    "identity": "Use case: stylized-concept\nAsset type: high quality science-fiction strategy game planet art-direction contact sheet, landscape 3:2 composition.\nPrimary request: three beautifully rendered believable inhabited planets as seen from space, shown as a coherent comparative triptych. Three columns, exactly one full sphere per column, very dark neutral black background, ample spacing. Clean understated labels below each planet only: \"MINERO\", \"TECHNO\", \"AGRO\".\nReference direction: NASA Viking global Mars imagery for rust colored dry terrain and irregular white polar caps; NASA Blue Marble for cloud belts, water/land separation and thin atmosphere; NASA Black Marble night lights for organic clustered city morphology following coastlines and regional corridors. Invent geography; do not copy Earth's continents. These are verbal visual research references, no image attachments.\nComposition: all planets completely in frame, common camera distance, Minero medium diameter, Techno 89% of Minero diameter, Agro 111% of Minero diameter. Large enough to inspect surface. Shared white sunlight from upper left/front. On EVERY globe, two thirds of visible projected disk illuminated, rightmost approximately one third in deep night shadow, with a gently curved terminator and narrow twilight. Night hemisphere remains dark enough that city emissions stand out strongly. Surface remains spherical, no cutaways.\nMINERO: rust, terracotta, ochre and charcoal rocky mineral terrain, large coherent geological shapes, dry basins and subtle craters, almost no water, small irregular polar ice, extremely thin warm atmospheric rim, sparse wispy cloud haze. Night side has distinct warm ivory-gold industrial settlement clusters linked by fine sparse networks, unmistakably cities rather than lava. Moderate population.\nTECHNO: cool slate blue, indigo and muted violet land-dominated rocky surface, limited inland seas, subdued metallic gray urban districts embedded in terrain, small ice caps, delicate broken white clouds and thin blue-violet atmospheric limb. Night side has clustered white-gold metropolitan archipelagos and dense connected regional city networks, believable at planetary scale, some unlit spaces. Moderate population, no worldwide circuit-board lines.\nAGRO: lush emerald/olive green broad continents, turquoise shallow coasts and deep teal seas covering about 40-45% of surface, irregular white polar cap, elegant broken sweeping white cloud systems, subtle teal atmospheric rim. Night side has clearly visible ivory-gold coastal cities and branching inland clusters, some large urban centers but plentiful dark countryside. Moderate population, not uninhabited.\nStyle: cinematic physically inspired 3D planet concept art with strong readable large forms suitable for small game thumbnails; detailed yet restrained. White sun preserves material colors, atmosphere is thin not neon. City lights locally exaggerated for game legibility, fine clustered sparkle and modest bloom, not gigantic individual bulbs. No sun in frame, no moons, rings, ships, lens flare, nebula, decorative UI, watermarks, extruded skyscrapers or glowing lava cracks. Only three specified labels, no other text.",
+    "population": "Use case: stylized-concept\nAsset type: landscape 3:2 art-direction comparison board for a strategy game, three equal columns, exactly three full globe views.\nPrimary request: show the SAME fictional green agricultural planet at three population stages, maintaining exactly the same terrain geography, cloud pattern, ice caps, diameter, camera, orientation, atmospheric rim, sunlight, exposure and shadow placement between the three panels. Only settlement footprint and city light coverage change. This is a concept illustration of population growth. Exact labels below globes: \"LOW POPULATION\", \"MEDIUM POPULATION\", \"HIGH POPULATION\".\nPlanet: broad emerald and olive-green continents, deep dark teal seas occupying 40% of sphere, turquoise coastlines, irregular small northern white ice cap, thin white broken clouds that leave the night cities mostly visible. Dark neutral black backdrop. All spheres large, equally sized, fully visible with generous margins. Realistic cinematic 3D rendering with strong large-scale forms and thin subdued teal atmospheric limb; not a neon orb. Common white sunlight from upper left/front, two thirds of each visible disk in day, rightmost one third in deep night, softly curved terminator and narrow twilight.\nRepeat identical invented coastline on every globe: an elongated northern continent runs diagonally from upper middle into the middle-right night region, a broad southern continent crosses the lower half with a narrow branching dark sea between them, island chain near equator. No recognizable Earth geography.\nLOW: sparse but legible warm ivory-gold city clusters on right night side, isolated coastal settlements and a few inland centers, huge dark spaces.\nMEDIUM: preserve original centers and expand them, add secondary clusters, connecting fine branching transportation corridors, visibly larger total luminous settlement area; large unlit rural regions remain.\nHIGH: preserve and expand original centers into clearly extensive megacity networks and regional metropolitan belts on the dark-side land, many bright clustered nodes; still black oceans, dark rural gaps, clearly green agricultural dayside. Very obvious progression in covered area, not merely overall exposure or brightness. Near night/day boundary emissions fade out gently. No giant glowing blobs, no rectilinear planet-wide grids, no lights in seas, no lava.\nReference direction: NASA Black Marble organic nightlight clusters and NASA Blue Marble natural land/water/cloud separation; fictional geography. Fine texture within cities, modest controlled bloom. No moons, rings, star fields, space ships, lens flare, neon outlines, buildings protruding from the sphere, decorative UI or watermarks. Only the three specified labels."
+  },
+  "references": [
+    {
+      "title": "NASA SVS day/night cycle",
+      "url": "https://svs.gsfc.nasa.gov/5477/",
+      "purpose": "Day/night transition and pairing of daytime surface with night lights",
+      "credit": "NASA Scientific Visualization Studio"
+    },
+    {
+      "title": "NASA Black Marble spheres",
+      "url": "https://science.nasa.gov/earth/earth-observatory/earth-at-night/spheres-and-animations/",
+      "purpose": "Organic settlement clusters and large dark gaps"
+    },
+    {
+      "title": "Viking global color Mars",
+      "url": "https://www.jpl.nasa.gov/images/pia00407-global-color-views-of-mars/",
+      "purpose": "Dry warm terrain, broad geological variation and polar ice",
+      "credit": "NASA/JPL/USGS"
+    }
+  ],
+  "direction": {
+    "composition": "Approximately two thirds of projected visible disk lit and one third in shadow; common light direction and exposure for comparisons.",
+    "typeIdentity": "Minero rust/ochre, Techno slate blue/indigo/violet, Agro emerald/olive with teal seas. Preserve Agro > Minero > Techno size convention.",
+    "population": "Independent of production type. Grow stable seeded settlement clusters into connected regions. Increase coverage first, brightness modestly. Zero population means zero artificial emission. No assumed mapping from game level to population.",
+    "layers": [
+      {
+        "layer": "Terrain and water",
+        "controls": "Seed, continent scale, sea level, terrain palette, roughness",
+        "reuse": "Shared geographic field drives land, sea, coast and settlement eligibility."
+      },
+      {
+        "layer": "Polar ice",
+        "controls": "Extent, irregular edge, tint",
+        "reuse": "Latitude plus seeded variation; optionally north/south extents independent."
+      },
+      {
+        "layer": "Settlement emission",
+        "controls": "Population, occupied area, node density, local intensity",
+        "reuse": "Shared settlement pattern vocabulary masked to each world's eligible land, excluding water/ice by default. Preserve existing nodes as population grows."
+      },
+      {
+        "layer": "Clouds",
+        "controls": "Coverage, scale, breakup/warp, drift speed",
+        "reuse": "Small shared masks plus sphere-space procedural variation, separately moving cloud layer; clouds attenuate city lights."
+      },
+      {
+        "layer": "Atmosphere",
+        "controls": "Thickness, opacity, subtle type tint",
+        "reuse": "Thin view/light-dependent rim; avoid uniformly glowing shell."
+      }
+    ],
+    "futureImplementation": "Treat layers as conceptual channels, not necessarily separate meshes or one full texture each. Combine surface, water, ice and city masks in a surface material; separate cloud shell and atmosphere if needed. Keep day/night and sunlight out of base-color maps. Evaluate night emission from normal/light direction. Evaluate procedural fields in sphere space or ensure seamless longitude. Cache slow-changing procedural maps; avoid heavy per-frame noise by default.",
+    "starterBudget": "Proposed starting sizes only: 512x256 surface, packed masks, shared 256-512 cloud/noise assets. Verify nightlight legibility at actual thumbnail size and profile on target hardware before deciding final resolution.",
+    "review": "Concepts show desired identities and population progression. Mountains are exaggerated and some high-population lights extend too far into day; flatten relief and strengthen daylight emission suppression in implementation. Approximate visual comparisons, not pixel-identical parameter sweeps or calibrated population values. Retain dark gaps even at high population."
+  }
+}

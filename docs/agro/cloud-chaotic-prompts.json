@@ -1,0 +1,16 @@
+{
+  "tool": "Built-in image_gen",
+  "prompt": "Use case: style-transfer. Asset type: production grayscale equirectangular cloud-opacity texture for a realtime planet. Input image 1 is the PRIMARY VISUAL REFERENCE for cloud morphology; image 2 is the EXISTING MAP TO REPLACE. Redesign the second map to closely match the first reference's less directional, chaotic natural satellite weather, with much softer smoother small details. Eliminate the existing repeated parallel diagonal streaks and regularly spaced bright knots. Use irregular asymmetrical cloud banks of widely varied size, loose curved broken fronts oriented in many directions, meandering wisps, small turbulent eddies, mottled soft cloudlets and uneven large black clear-sky openings. Follow the first reference closely in spatial complexity and softness, with some north-south cloud structures and broad curved arcs rather than all bands streaming the same way. Natural open curls are welcome, but no prominent hurricane eye or closed giant cyclone: this is the calm endpoint of a separate storm-strength control. Fine structure must look like smooth satellite cloud opacity, not sharp lightning, cracked marble, branching veins or embossed ridges. Pure white/gray density on pure black, roughly half clear sky. Flat full-bleed 2:1 rectangular global map, preferably 2048x1024. Seamlessly compatible left/right longitude edges; sparse softly horizontal detail at the extreme poles. No globe, terrain, lighting, shading, color, text, frame, rounded corners, icons or UI from the reference. Cloud shapes must stay legible when reduced to 512x256. Replace the entire weather arrangement; preserve only the grayscale texture purpose and aspect ratio.",
+  "references": [
+    "docs/agro/clouds-morphology-reference.png",
+    "docs/agro/clouds-calm-master.png"
+  ],
+  "master": "docs/agro/clouds-calm-chaotic-master.png",
+  "runtime": "public/planets/agro/cloud-weather.png",
+  "channels": {
+    "R": "Original cyclone map, byte-for-byte preserved",
+    "G": "Revised chaotic calm weather, seamless and opacity distribution matched",
+    "B": "Unused (0)",
+    "A": "Unused (255)"
+  }
+}

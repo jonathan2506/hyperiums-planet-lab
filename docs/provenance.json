@@ -1,0 +1,830 @@
+{
+  "inspectedOn": "2026-11-12",
+  "origin": "https://reborn.hyperiums.com",
+  "modules": [
+    {
+      "name": "texture",
+      "source": "https://reborn.hyperiums.com/_next/static/chunks/2300-b0fd4a12c9c466dd.js",
+      "moduleId": 23320,
+      "sha256": "30570d0af59397ec717af81f1bfe04df116f7993ccb8060fccafb4df6d07edf2"
+    },
+    {
+      "name": "sprites",
+      "source": "https://reborn.hyperiums.com/_next/static/chunks/2300-b0fd4a12c9c466dd.js",
+      "moduleId": 18652,
+      "sha256": "fe745e0854606d888008a7c937f1775765acb34e29556fabc8a6c705107ff381"
+    },
+    {
+      "name": "viewer",
+      "source": "https://reborn.hyperiums.com/_next/static/chunks/4857-92774b8643e123a2.js",
+      "moduleId": 86518,
+      "sha256": "850d421d25dd85f24f26916eb3600e23e8032ee43f48a0b84ed5183a8fb7c981"
+    },
+    {
+      "name": "rotation",
+      "source": "https://reborn.hyperiums.com/_next/static/chunks/4857-92774b8643e123a2.js",
+      "moduleId": 56374,
+      "sha256": "00366f54df88544ff35738742622dbd2157adb571f3ebca76d0e91ac1ec6edcb"
+    },
+    {
+      "name": "scale",
+      "source": "https://reborn.hyperiums.com/_next/static/chunks/5219-867550a6f43f7176.js",
+      "moduleId": 92001,
+      "sha256": "dd7a3b1d808b4ad8a45c1b0ede285ce8031459a838dc1abf1d0c0de7b7e75142"
+    }
+  ],
+  "sprites": [
+    {
+      "file": "Agro10.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Agro10.png",
+      "bytes": 4187,
+      "sha256": "fcdf1188eaf8d7ff72b43f68ac27be1795ef6ca64841d4bc92ede1b8a3827a6a"
+    },
+    {
+      "file": "Agro11.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Agro11.png",
+      "bytes": 5620,
+      "sha256": "386bc0d47e5c928f4eab81084027c9ab780925ca2ebfe620e62e08d67bfaf620"
+    },
+    {
+      "file": "Agro110.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Agro110.png",
+      "bytes": 2609,
+      "sha256": "648e6ce1709ee05a1c4fe11188b052f9b6c1f212e05456b53afe396c0f2580fd"
+    },
+    {
+      "file": "Agro111.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Agro111.png",
+      "bytes": 5858,
+      "sha256": "29762ef61994ebe6c683b7dfbb1f0f8320ec9068bfe8d5285b404b6a5cb9a8ba"
+    },
+    {
+      "file": "Agro112.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Agro112.png",
+      "bytes": 5589,
+      "sha256": "81f5914c7f3ad9802445a0d657a3e0c49ff0b74b5d898db0f19ead605cdada8d"
+    },
+    {
+      "file": "Agro113.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Agro113.png",
+      "bytes": 3691,
+      "sha256": "6d7bcb380c45b294e240fe9557f8371a0792c1e09f48f28753b2e9adc369b08d"
+    },
+    {
+      "file": "Agro12.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Agro12.png",
+      "bytes": 7111,
+      "sha256": "9087dbf72f979a818126f5c188b446035d1b8d2de6209aeda20e0a094f83da4a"
+    },
+    {
+      "file": "Agro13.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Agro13.png",
+      "bytes": 5318,
+      "sha256": "19201cf87bb4f0f169a4d3b5d06f9f66bb781b712a2b43376ce9e7232ca80518"
+    },
+    {
+      "file": "Agro14.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Agro14.png",
+      "bytes": 5871,
+      "sha256": "cb3543dfef752d4b6b7d78bb21e17e3fa3ed3c30f0b78b25324fb781c2156409"
+    },
+    {
+      "file": "Agro15.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Agro15.png",
+      "bytes": 5006,
+      "sha256": "8cc01e2fb8e507dfb78b788be69c0c0c6535fb7309bb9a4fd8dfc2fef637b313"
+    },
+    {
+      "file": "Agro16.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Agro16.png",
+      "bytes": 5503,
+      "sha256": "ea8d45a259a7c870011c53679940f20d83ec79673b037fe57937336fd18c01e5"
+    },
+    {
+      "file": "Agro17.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Agro17.png",
+      "bytes": 5403,
+      "sha256": "78343e0361342cc70f52e784c4fef2178f9e9a21ff46ff00bb888d41f34977bf"
+    },
+    {
+      "file": "Agro18.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Agro18.png",
+      "bytes": 6444,
+      "sha256": "d0f84d93b9ad1892725bc174d31269c369379c94b5ae3886ad5deff8df98cc66"
+    },
+    {
+      "file": "Agro19.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Agro19.png",
+      "bytes": 4714,
+      "sha256": "e009c34f1f98b77a9d3b7de1c8100316358481d7c61dac18880a4ea9f7434193"
+    },
+    {
+      "file": "Agro20.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Agro20.png",
+      "bytes": 7161,
+      "sha256": "0613dd3972d030eccd75117d3932d794ed7ec343e9a7f7e3be8615994d47e5d4"
+    },
+    {
+      "file": "Agro21.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Agro21.png",
+      "bytes": 6936,
+      "sha256": "ace04dfa69ccf3affc6eea2194ee96e4df1a70a828464d7544610480a6d36413"
+    },
+    {
+      "file": "Agro210.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Agro210.png",
+      "bytes": 7265,
+      "sha256": "f2e2eafc36e628ef1d6682a2ad0068c81a7131486d7884423bcb68ad5729f8f6"
+    },
+    {
+      "file": "Agro211.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Agro211.png",
+      "bytes": 8962,
+      "sha256": "ead20c0dae2350909305480302b51beddc5d4d18afba544d5582ad7cf4f12c97"
+    },
+    {
+      "file": "Agro212.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Agro212.png",
+      "bytes": 6988,
+      "sha256": "e51708f9d5dbc49fce83aaa598acf4cf852fb9f428e39744b5a11318ddc4357d"
+    },
+    {
+      "file": "Agro213.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Agro213.png",
+      "bytes": 8544,
+      "sha256": "aae05239f17a62e62666ee6c2e15a1f16abaa19ccc6c137d749d2d0ac2db0082"
+    },
+    {
+      "file": "Agro214.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Agro214.png",
+      "bytes": 6676,
+      "sha256": "997f49b521ae58ce39a808e081ea5256f203e2cc7ccc778233a2c46410ad3d6d"
+    },
+    {
+      "file": "Agro22.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Agro22.png",
+      "bytes": 6920,
+      "sha256": "d100deb9ea9e0d60e9bb5af5fadc06d1afc8c1fbdf3d9d7f2a45a05284fe5cf0"
+    },
+    {
+      "file": "Agro23.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Agro23.png",
+      "bytes": 6970,
+      "sha256": "fd387275894905cdb8286a7be05a9ad481efaf346016fea47d6e2c4427943867"
+    },
+    {
+      "file": "Agro24.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Agro24.png",
+      "bytes": 6178,
+      "sha256": "98b0860f036c7f928775c6548ca9d2bb1f6ff28718826773d0365a4afdbb2635"
+    },
+    {
+      "file": "Agro25.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Agro25.png",
+      "bytes": 7566,
+      "sha256": "c49b3a59a5744bd410d20d293aaf23e38186dfa55acf2848fab2199ac3f9cb54"
+    },
+    {
+      "file": "Agro26.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Agro26.png",
+      "bytes": 7690,
+      "sha256": "9cc31350d0e9776e91fa8d3c027ec6bfe168594b1fa68b13c507d25cd258384e"
+    },
+    {
+      "file": "Agro27.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Agro27.png",
+      "bytes": 7405,
+      "sha256": "874ec3dd7310f074129443d17b728c3990fcdd55ace7b22b59227e79f23dddb7"
+    },
+    {
+      "file": "Agro28.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Agro28.png",
+      "bytes": 7807,
+      "sha256": "31c2ccd23e0dd3792657f4bfae56fd011b7b5517233a82e8f9c86c5a81dfe900"
+    },
+    {
+      "file": "Agro29.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Agro29.png",
+      "bytes": 8751,
+      "sha256": "504749216843010aea91ec0afa8489fa5b81a1891d6b2d001b5029bb481429e0"
+    },
+    {
+      "file": "Agro30.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Agro30.png",
+      "bytes": 9408,
+      "sha256": "188537951a99a0a2992ee805ae8979fc3d62ffdfe857217f631909e9e0401cdd"
+    },
+    {
+      "file": "Agro31.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Agro31.png",
+      "bytes": 12631,
+      "sha256": "4e0b5a513e142d3f98491232dc4096b9b3013fdb30bc0f8b8e776b4bd4f66196"
+    },
+    {
+      "file": "Agro32.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Agro32.png",
+      "bytes": 12331,
+      "sha256": "70caa0a3d7ff8e42fbc983da1a6420b99d99fac84d819c4f6ad02ca22b03e533"
+    },
+    {
+      "file": "Agro33.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Agro33.png",
+      "bytes": 13234,
+      "sha256": "c9ad98dcd0fd7d90c0fd30270fa12b9d180501ca8a2eccf8141c4181324d214e"
+    },
+    {
+      "file": "Agro34.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Agro34.png",
+      "bytes": 10122,
+      "sha256": "f8247cb3e20305ed5957979eca2d8473224b82229f37386b14028b3dde263785"
+    },
+    {
+      "file": "Agro35.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Agro35.png",
+      "bytes": 14005,
+      "sha256": "0ea6e28f0c2b9710d4b2931124c804309686a691ab0b4740f79d9e4d940f2e41"
+    },
+    {
+      "file": "Agro36.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Agro36.png",
+      "bytes": 8739,
+      "sha256": "347237fac1e0a48ff0faab62ec80f9274782b595480fa0be88bae852c3431bee"
+    },
+    {
+      "file": "Agro37.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Agro37.png",
+      "bytes": 10091,
+      "sha256": "2a03790706a712f676245fe9cba14562ada49db679546e37e5f9266af256d28d"
+    },
+    {
+      "file": "Agro38.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Agro38.png",
+      "bytes": 10043,
+      "sha256": "f6e427ee726785fab45a6b3b87edbb5a013156e79a017c5beb42a16291832e85"
+    },
+    {
+      "file": "Agro39.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Agro39.png",
+      "bytes": 10016,
+      "sha256": "5a40ba3d5ab652775434e5a67296439122b93b6fdc9d697073a23125cf594a78"
+    },
+    {
+      "file": "Agro40.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Agro40.png",
+      "bytes": 17694,
+      "sha256": "12b6db83be933e69bb4359b6d8db57cab55c93ac2662216b755536b4c6de0967"
+    },
+    {
+      "file": "Agro41.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Agro41.png",
+      "bytes": 14102,
+      "sha256": "964d4d38877f24a371dd79cc37fc750b18c1ce3007d64e91461e084a3e528aca"
+    },
+    {
+      "file": "Agro42.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Agro42.png",
+      "bytes": 15026,
+      "sha256": "8f70a65e72630a4240253a3a7cc5546d89f1740ebaccd0757a110c92fa1bb2e9"
+    },
+    {
+      "file": "Agro43.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Agro43.png",
+      "bytes": 12898,
+      "sha256": "275bd9a5121e21d321de963a507aa60e9f29146be193bf726704f86415606630"
+    },
+    {
+      "file": "Agro44.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Agro44.png",
+      "bytes": 12997,
+      "sha256": "1160e5dcb599faf8333edbf8ee10ff6c441b5e5f1a7a5fd64541602e87897253"
+    },
+    {
+      "file": "Minero10.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Minero10.png",
+      "bytes": 4634,
+      "sha256": "98cf216bc93352b236bdeb5137f4cf9bf78ffd7591ddaa1fccf7374f7188aca0"
+    },
+    {
+      "file": "Minero11.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Minero11.png",
+      "bytes": 4163,
+      "sha256": "698e06cbf7bfe281a396d78cc757aca0f64aa4c2a4c660de5a9441628d3b4128"
+    },
+    {
+      "file": "Minero110.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Minero110.png",
+      "bytes": 7197,
+      "sha256": "3b10bb26c8e6c41645cdce1f398a46429a1db579ec161636f2f4944f81c936a3"
+    },
+    {
+      "file": "Minero111.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Minero111.png",
+      "bytes": 5453,
+      "sha256": "396ca74306bbeadfbc5db5f60a43c34243dd36aa7e124c9233ce7fc9d544e6d5"
+    },
+    {
+      "file": "Minero112.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Minero112.png",
+      "bytes": 6405,
+      "sha256": "bafa8ab64375c1da8458bff505bc833fefc7fc8b129b67af92b5888c2a59d59a"
+    },
+    {
+      "file": "Minero113.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Minero113.png",
+      "bytes": 3761,
+      "sha256": "33258c94b46bc56f42377da60359cd0b077ab3c6e45ed1cdd4695df9bd38d496"
+    },
+    {
+      "file": "Minero12.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Minero12.png",
+      "bytes": 4557,
+      "sha256": "8b55f19eb477a364867432d5df1340a663c69f34cfa563bd8572381b84a67f27"
+    },
+    {
+      "file": "Minero13.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Minero13.png",
+      "bytes": 4261,
+      "sha256": "99fc30e7757469cabacc28d2482ca1b653a2430ef79cdafa51aba4049962be6f"
+    },
+    {
+      "file": "Minero14.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Minero14.png",
+      "bytes": 4739,
+      "sha256": "68226c5c5dda5f4940e2fc06f00f84b328ee7c01bc9135633d80a42a552d6fb1"
+    },
+    {
+      "file": "Minero15.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Minero15.png",
+      "bytes": 6343,
+      "sha256": "b096a8d4b947110144c52f8418f102c3153f36f7f39653f1c80240ea310309e9"
+    },
+    {
+      "file": "Minero16.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Minero16.png",
+      "bytes": 5553,
+      "sha256": "091485ef45e07e54fe53d356f3ae72ab4321c6c6ee5a27bb8ad69a2fc1f4967b"
+    },
+    {
+      "file": "Minero17.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Minero17.png",
+      "bytes": 6082,
+      "sha256": "3015a17e68cb33d98b585b0a61cfa359d6c2d160fd2d53611eaf1a16e1ab08e9"
+    },
+    {
+      "file": "Minero18.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Minero18.png",
+      "bytes": 4812,
+      "sha256": "b9af3b41f240fffd51fb34738fbf2b5fdf115a56025d69f15ec9b9cc7b227364"
+    },
+    {
+      "file": "Minero19.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Minero19.png",
+      "bytes": 5295,
+      "sha256": "49b236efb41b0817e01c0a6a75af11e3c7f12c6c522a2816d65a06d389e0c288"
+    },
+    {
+      "file": "Minero20.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Minero20.png",
+      "bytes": 6759,
+      "sha256": "cb52e1e7510b32e5479177e63951489a71630f5669f9889b30c3162a2f700af0"
+    },
+    {
+      "file": "Minero21.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Minero21.png",
+      "bytes": 5482,
+      "sha256": "ff7f1bf8706653d41809ad3cb74786b01f7d0f78f4b10fdecd9f333f0dff7f6c"
+    },
+    {
+      "file": "Minero210.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Minero210.png",
+      "bytes": 7298,
+      "sha256": "779021c23ba373ba2db41d2a3acc6fd4d5f46895de4938dc040041d7caa7e3cf"
+    },
+    {
+      "file": "Minero211.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Minero211.png",
+      "bytes": 9739,
+      "sha256": "d43cbdce5ed0a49b590854f6c76ddbc9d6da93d3607596e11298eb6ec55a3b9d"
+    },
+    {
+      "file": "Minero212.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Minero212.png",
+      "bytes": 6927,
+      "sha256": "b6ac0a0e564c2d2e6d9c1838755d04eee835fa3659faf0615cf39c23440f04ab"
+    },
+    {
+      "file": "Minero213.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Minero213.png",
+      "bytes": 9706,
+      "sha256": "e2761938c6329417d6f8096b6f55663e88c1c71b52fe3ba757ff2be3d1382483"
+    },
+    {
+      "file": "Minero214.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Minero214.png",
+      "bytes": 5887,
+      "sha256": "bc547e17b6521881a7d227fd2447410d08bdb5988ed0726d89e13f3a330bdb95"
+    },
+    {
+      "file": "Minero22.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Minero22.png",
+      "bytes": 6425,
+      "sha256": "c1442944cc5994a74b814c574803be2bb756384a8b111a300050c1c703ebe567"
+    },
+    {
+      "file": "Minero23.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Minero23.png",
+      "bytes": 5506,
+      "sha256": "b06c0eae43edf4891e2c573b233d599dec53375eb86a30897f2ddeb127e2adba"
+    },
+    {
+      "file": "Minero24.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Minero24.png",
+      "bytes": 5625,
+      "sha256": "bdc1c90b954c38fa4f12a67992a4e12b57ed7940cf71aa36ba9abe5dd8d890b8"
+    },
+    {
+      "file": "Minero25.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Minero25.png",
+      "bytes": 6753,
+      "sha256": "9ac9071af5837a5b1b2aa2b7189cf1ecfba350921f3c46195b3b32417a877ab9"
+    },
+    {
+      "file": "Minero26.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Minero26.png",
+      "bytes": 6277,
+      "sha256": "e62de7fb890dc9d5c24ab81238d747b227c3c45a82a3a7980c510f6d4244ebf2"
+    },
+    {
+      "file": "Minero27.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Minero27.png",
+      "bytes": 7325,
+      "sha256": "fec03c022aab87b4d52e36167129819d1348d072bfc9a900e956a5ead1993249"
+    },
+    {
+      "file": "Minero28.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Minero28.png",
+      "bytes": 6514,
+      "sha256": "3591ee488a26857284597eebd5b72543aa83a1f6db905e74c39d4e0722c5ee85"
+    },
+    {
+      "file": "Minero29.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Minero29.png",
+      "bytes": 7467,
+      "sha256": "ce7ebbcd197abf57f8cc4e9524660dbce92d8ad9c8810d5304c2cdb6e4231ebc"
+    },
+    {
+      "file": "Minero30.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Minero30.png",
+      "bytes": 8494,
+      "sha256": "0e2b8532e14acfd95d2c5771d7a585f3ed2391e689f0206353089148f49ea9a7"
+    },
+    {
+      "file": "Minero31.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Minero31.png",
+      "bytes": 10703,
+      "sha256": "0f9d4b132a99fa07d0d61dd200499171cf102c97f8c1c9ea199dcdd6fbdd316e"
+    },
+    {
+      "file": "Minero32.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Minero32.png",
+      "bytes": 11546,
+      "sha256": "e1d28195a75a9314cd6ac1a3ba858c0e565e05388659abddc31a9abcfc2bcbca"
+    },
+    {
+      "file": "Minero33.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Minero33.png",
+      "bytes": 12027,
+      "sha256": "c8326f776a1aa3104be295760caca2a8c427ee29e722e3b9a50214f00f6006bf"
+    },
+    {
+      "file": "Minero34.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Minero34.png",
+      "bytes": 10429,
+      "sha256": "b39133a0613de05e2e44648f8c22eb9c02387f401ea5edb70e1d7956f5e27fc8"
+    },
+    {
+      "file": "Minero35.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Minero35.png",
+      "bytes": 10557,
+      "sha256": "84c9730435bab063ac205755a7b40b78fcd03a0206a2859688265ca1931cf1d1"
+    },
+    {
+      "file": "Minero36.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Minero36.png",
+      "bytes": 10318,
+      "sha256": "4dd2d6e23d976eb6e255af2b95b9e2aa652bacd0bbb9353bb9e6014eaac4a45e"
+    },
+    {
+      "file": "Minero37.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Minero37.png",
+      "bytes": 9692,
+      "sha256": "b90e16f444396b285b8869534b53357769c5dfc0c11f815fa91760a28fd8c5c3"
+    },
+    {
+      "file": "Minero38.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Minero38.png",
+      "bytes": 9905,
+      "sha256": "7598549cb6523fe9db5c8772e814da49acdb3f151b9d520887fdcba1bf40d402"
+    },
+    {
+      "file": "Minero39.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Minero39.png",
+      "bytes": 9664,
+      "sha256": "dde793c91f11aca37cdcb65e31e3ebbb12394b000968e4d337ec6f281c587e95"
+    },
+    {
+      "file": "Minero40.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Minero40.png",
+      "bytes": 12235,
+      "sha256": "9c76cb38352f8e18493dc951facaa5415c4d5ea5003e234da61e416b3de7c4d5"
+    },
+    {
+      "file": "Minero41.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Minero41.png",
+      "bytes": 11924,
+      "sha256": "ecf39e766e42373644ed7def7ad21e61d988071f25c28f7bad789125afc83f84"
+    },
+    {
+      "file": "Minero42.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Minero42.png",
+      "bytes": 13679,
+      "sha256": "3d77528db6208e9cfa1b5acf2272dfee108d14a7f6c72879f97d392a8f715d6e"
+    },
+    {
+      "file": "Minero43.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Minero43.png",
+      "bytes": 14893,
+      "sha256": "19b897aee5437dab994c51fcd24b2727bc03b19485faa402edcc313f985142a6"
+    },
+    {
+      "file": "Minero44.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Minero44.png",
+      "bytes": 13752,
+      "sha256": "a05d98878ab980b1886604f33981f2714c45620d163a54a16841b5945e1be4e1"
+    },
+    {
+      "file": "Techno10.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Techno10.png",
+      "bytes": 5424,
+      "sha256": "90e20de9e7b2ec3b5c3823f0ab395d7acb5a84a800d58e8e771ac81a5a086c99"
+    },
+    {
+      "file": "Techno11.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Techno11.png",
+      "bytes": 5412,
+      "sha256": "b070e70c42d97aa595bccb18d96b00fe363bec7cc4e781a62f906ded5ed263cb"
+    },
+    {
+      "file": "Techno110.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Techno110.png",
+      "bytes": 3950,
+      "sha256": "c80a49ca02d73eda8604f8293d9346e15c48f6142dd6f2a2b0268bd814d1fa66"
+    },
+    {
+      "file": "Techno111.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Techno111.png",
+      "bytes": 4757,
+      "sha256": "d6fd22dd823b4a8a496ed197e8979a07b4be6132c7cdfb90e91941cc6b36c6b2"
+    },
+    {
+      "file": "Techno112.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Techno112.png",
+      "bytes": 3979,
+      "sha256": "66514763df7ba218f8165cd2c0be17185560a5e781d6fabcc02912baaf207db9"
+    },
+    {
+      "file": "Techno113.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Techno113.png",
+      "bytes": 5353,
+      "sha256": "424a646bb619200ebdb0a77d7921a9f1b8db818753785e823b8552c37abec76c"
+    },
+    {
+      "file": "Techno12.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Techno12.png",
+      "bytes": 4162,
+      "sha256": "5e81a7d3fce330cf0f7406d9ea07af5c040ed1e65a99b7d1351ff6d22e406066"
+    },
+    {
+      "file": "Techno13.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Techno13.png",
+      "bytes": 5891,
+      "sha256": "2637feb7b749faaf5bbc6a6b875d1dc1e419643f85d3bf0769c987768f9ddb26"
+    },
+    {
+      "file": "Techno14.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Techno14.png",
+      "bytes": 4434,
+      "sha256": "d101ea0d1a10f2e3ae6722093a7a598b3743cabb0f084ff6bb1f2d53175da529"
+    },
+    {
+      "file": "Techno15.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Techno15.png",
+      "bytes": 5783,
+      "sha256": "9f06ff6b6c9256cbae62b59d2d54e203c1e8834d4ffca3534b447e342305642e"
+    },
+    {
+      "file": "Techno16.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Techno16.png",
+      "bytes": 5113,
+      "sha256": "b757cbdf64290f4058a2a10a82f2d19a3ddc1fc491849dc8508f29669cf402ee"
+    },
+    {
+      "file": "Techno17.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Techno17.png",
+      "bytes": 4841,
+      "sha256": "58446c448a5a3ba1ff7b09f69ab3fc809ffb43fbb8164c32abf2829e79cd0f2e"
+    },
+    {
+      "file": "Techno18.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Techno18.png",
+      "bytes": 5784,
+      "sha256": "1af4a5e7c38b761840de890bd17054f86500467762e5c7da5a695514661559d3"
+    },
+    {
+      "file": "Techno19.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Techno19.png",
+      "bytes": 5533,
+      "sha256": "4ee76d3929b24f513fbe717e5977d4dba9e520a9abdb69b669ea73c5c3da2461"
+    },
+    {
+      "file": "Techno20.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Techno20.png",
+      "bytes": 6709,
+      "sha256": "33e0d86eceff694e2758c9478d4d3cf19fecf15c71f2d8991d09e639e8db6153"
+    },
+    {
+      "file": "Techno21.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Techno21.png",
+      "bytes": 6036,
+      "sha256": "98bff9ab7ee407a175ac05e5735b9497dafca3053c67f33fcde7972db432ea26"
+    },
+    {
+      "file": "Techno210.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Techno210.png",
+      "bytes": 6898,
+      "sha256": "289a03751f9486a249932bda58331bb19aec7b4e26d5f06885a0f8e42a3c9729"
+    },
+    {
+      "file": "Techno211.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Techno211.png",
+      "bytes": 7586,
+      "sha256": "097aa0fa4d57bbf25d39130ab1104b726dc28933bd12a82ff5c9926068bde7c5"
+    },
+    {
+      "file": "Techno212.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Techno212.png",
+      "bytes": 4801,
+      "sha256": "fb1c1932fa8c46c3718a2ca99dc7d453542ada581240df7e0ad4e1a8c0ec2f8c"
+    },
+    {
+      "file": "Techno213.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Techno213.png",
+      "bytes": 5391,
+      "sha256": "adec0935ed5b459be680b6ce6b041e1f79c8f1dd1d44e686a193a1cea6d063d2"
+    },
+    {
+      "file": "Techno214.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Techno214.png",
+      "bytes": 5517,
+      "sha256": "6d7d59f10beaea118c85def078e57bfaeb7fea1ce47ad19613f55c5838ff607b"
+    },
+    {
+      "file": "Techno22.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Techno22.png",
+      "bytes": 6012,
+      "sha256": "926af232218f07f1a2672dd8ad2c68bebc97e32b91761bd4f8ebf52ebefea3db"
+    },
+    {
+      "file": "Techno23.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Techno23.png",
+      "bytes": 9391,
+      "sha256": "34def95adf5b0e8d3ad777dedf5888f428b395c5c182fafdf681b93dea92a877"
+    },
+    {
+      "file": "Techno24.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Techno24.png",
+      "bytes": 5938,
+      "sha256": "6d375f50842bb54be8134cb8d532bf2e347dfdb0aba5dac804f9db6dbfbd9772"
+    },
+    {
+      "file": "Techno25.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Techno25.png",
+      "bytes": 7185,
+      "sha256": "467d042f342ec071414b0be3aa2f564a7381cd51162df7f4ecdfbbe629deecff"
+    },
+    {
+      "file": "Techno26.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Techno26.png",
+      "bytes": 6295,
+      "sha256": "7f374f4ad3cdb91d5dcddb62de88bc8a69c323c943a57a9bce6dcda344ec5d60"
+    },
+    {
+      "file": "Techno27.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Techno27.png",
+      "bytes": 7359,
+      "sha256": "85971593b20138eb733b91d24325c5fb759ea72f8b839ede0dfeef125cbd9075"
+    },
+    {
+      "file": "Techno28.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Techno28.png",
+      "bytes": 5852,
+      "sha256": "4ee93123e79dc584268f4b9e7fa049626a652d5e042afcaab6b30ae85d545d78"
+    },
+    {
+      "file": "Techno29.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Techno29.png",
+      "bytes": 7740,
+      "sha256": "a40fd823ab9b93e1ec4aadfc11f359fee56d98b0d35857f56bbd057bac3eec6f"
+    },
+    {
+      "file": "Techno30.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Techno30.png",
+      "bytes": 8133,
+      "sha256": "be60cf878fdf77a566a75fe1c43b9ee33ff2f41e0d78b7661486947f02724ffe"
+    },
+    {
+      "file": "Techno31.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Techno31.png",
+      "bytes": 8477,
+      "sha256": "02de3cef61977a29e4525cccdc7509c7fa97246bef831b1cbb1bac03dc4b631e"
+    },
+    {
+      "file": "Techno32.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Techno32.png",
+      "bytes": 9066,
+      "sha256": "6c472e0f074077ecd1ac731e0309d22cb69aacb23a1ada4f50db87795b40d016"
+    },
+    {
+      "file": "Techno33.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Techno33.png",
+      "bytes": 8849,
+      "sha256": "56d4ff661457da76ea45ac0549db68dce2d96c3c0b8b087724b15dfc84b3621e"
+    },
+    {
+      "file": "Techno34.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Techno34.png",
+      "bytes": 9437,
+      "sha256": "4c51ff46caed28f15f8206e245a897072827b43598d382ddf68fafe431b38141"
+    },
+    {
+      "file": "Techno35.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Techno35.png",
+      "bytes": 14027,
+      "sha256": "f6dd750f4705a218472aef04e1cab292a673dc3b6bceb5656881df710ae086fd"
+    },
+    {
+      "file": "Techno36.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Techno36.png",
+      "bytes": 10298,
+      "sha256": "065f9c5699d7595fcc1dcb00bfbf4634c51e1cc4432dc168d2793082efe51d22"
+    },
+    {
+      "file": "Techno37.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Techno37.png",
+      "bytes": 10433,
+      "sha256": "c84d4ff5f5bb999abe377cc789132e94ca5509693c0abd539f97d491c36f2d70"
+    },
+    {
+      "file": "Techno38.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Techno38.png",
+      "bytes": 10292,
+      "sha256": "cf7eda63ba5b38e5fd2dec8ed28f4e77e58db0a0d9b73aff50cb6f83b3e02ced"
+    },
+    {
+      "file": "Techno39.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Techno39.png",
+      "bytes": 9422,
+      "sha256": "90688ae1a4a6803db672d9b8aa7ad3ddf442bd22fb9e66421267038ac9675134"
+    },
+    {
+      "file": "Techno40.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Techno40.png",
+      "bytes": 12215,
+      "sha256": "7b25b962b3fcd3fa5def222b4fe776f7cbe63a402a044d30f66a01ab6fc01c28"
+    },
+    {
+      "file": "Techno41.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Techno41.png",
+      "bytes": 13005,
+      "sha256": "a33855ada396912f1ea8d898fd8bbd53b002ea9f432e55ffada7dcc34f4e93a7"
+    },
+    {
+      "file": "Techno42.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Techno42.png",
+      "bytes": 13472,
+      "sha256": "207ff4e4f2049e03f578c29a5cda82bfa7583b50a27bc4537ac97b584303eed4"
+    },
+    {
+      "file": "Techno43.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Techno43.png",
+      "bytes": 11026,
+      "sha256": "a7f0893cd659c3c8e1226533cae452b4ac9767b041dc61b9ffe4637268b24dfe"
+    },
+    {
+      "file": "Techno44.png",
+      "source": "https://reborn.hyperiums.com/planets/sprites/Techno44.png",
+      "bytes": 10482,
+      "sha256": "8e8080491c6cebe63c0aa77ac940cd6f906920fd6866a0a02dabc3c7390ac9d3"
+    }
+  ]
+}

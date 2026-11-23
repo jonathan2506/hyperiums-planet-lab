@@ -1,0 +1,63 @@
+.dna-gallery { padding-bottom:48px; }
+.dna-intro { display:flex; align-items:center; justify-content:space-between; gap:24px; padding:38px 0 28px; }
+.dna-intro h1 { margin:0 0 8px; font-size:clamp(32px,4vw,52px); font-weight:480; letter-spacing:-.055em; }
+.dna-intro p, .dna-traits { margin:0; color:#a2b3af; font-size:13px; line-height:1.65; }
+.dna-gallery button,.dna-gallery select,.dna-gallery input,.dna-gallery textarea { border:1px solid #354844; border-radius:5px; background:#111d20; color:#e1eae5; font:inherit; font-size:13px; padding:9px 12px; }
+.dna-gallery button:hover,.dna-gallery summary:hover,.dna-gallery a:hover { color:var(--green); }
+.dna-gallery .dna-generate { display:flex; align-items:center; gap:16px; padding:12px 16px; background:#c2e9b3; color:#142416; border-color:#c2e9b3; font-weight:650; }
+.dna-gallery .dna-generate:hover { background:#d5f3ca; color:#142416; }
+.dna-generate span { font-size:20px; line-height:16px; }
+.dna-toolbar { display:flex; align-items:end; justify-content:space-between; gap:16px; padding:18px 0;
+  border-block:1px solid var(--line); margin-bottom:22px; }
+.dna-toolbar label,.dna-actions label { display:grid; gap:7px; color:#b9c8c1; font-size:12px; }
+.dna-toolbar form { width:min(420px,48%); }
+.dna-toolbar form div { display:flex; gap:8px; margin-top:7px; }
+.dna-toolbar input { flex:1; min-width:0; background:#0b1418; }
+.dna-toolbar select { max-width:100%; }
+.dna-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(min(100%, calc(var(--desktop-width) + 2px)),1fr)); align-items:start; gap:18px; }
+.dna-card { --family:#b4e5a4; min-width:0; background:#0e181c; border:1px solid #2a383b; border-radius:8px; overflow:hidden; }
+.dna-minero { --family:#ebb186; }
+.dna-techno { --family:#b9baff; }
+.dna-card header,.dna-caption { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+.dna-card header { padding:14px 16px; }
+.dna-card h2 { margin:0; color:var(--family); font-size:17px; font-weight:550; }
+.dna-card h2 span { color:#b0c0bd; font:12px ui-monospace,monospace; }
+.dna-card a { font-size:12px; color:#becdc7; }
+.dna-stage { overflow:auto; background:linear-gradient(#091318de,#101c22db),url('/planets/starfield.png') center / 420px; border-block:1px solid #233035; }
+.dna-stage>div { display:grid; place-items:center; height:164px; }
+.dna-stage span { max-width:260px; text-align:center; color:#b3c2bd; font-size:12px; }
+.dna-card img { display:block; max-width:none; }
+.dna-caption { padding:8px 16px; font:10px ui-monospace,monospace; color:#99aca8; }
+.dna-caption a { font:inherit; }
+.dna-strip { display:flex; justify-content:space-around; align-items:end; gap:4px; padding:0 12px; }
+.dna-strip figure { margin:0; text-align:center; }
+.dna-strip figure>div { height:80px; display:grid; place-items:center; }
+.dna-strip figcaption { color:#97aaa7; font:10px ui-monospace,monospace; }
+.dna-traits { padding:14px 16px; }
+.dna-actions { display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:start; gap:0 10px; border-top:1px solid var(--line); padding:12px 16px; }
+.dna-actions>details,.dna-actions>[role=status] { grid-column:1/-1; margin-top:8px; }
+.dna-actions summary { cursor:pointer; font-size:13px; padding:6px 0; }
+.dna-actions>button { grid-column:2; grid-row:1; align-self:end; font-size:12px; }
+.dna-actions input,.dna-actions pre { width:100%; font:12px/1.55 ui-monospace,monospace; background:#091216; }
+.dna-actions pre { padding:10px; max-height:260px; overflow:auto; }
+.dna-gallery [role=alert] { color:#f4bcaa; }
+@media(max-width:720px) {
+  .dna-intro,.dna-toolbar { align-items:stretch; flex-direction:column; gap:15px; }
+  .dna-intro { padding:25px 0 20px; }
+  .dna-generate { align-self:flex-start; }
+  .dna-toolbar form { width:100%; }
+  .dna-toolbar select { width:100%; min-width:0; }
+}
+
+.dna-live-stage { border-top:1px solid var(--line); }
+.dna-live-viewport { width:var(--desktop-width); height:var(--desktop-height); margin:auto; display:grid; place-content:center; }
+.dna-live-viewport span { color:var(--muted); font-size:12px; }
+.dna-live-caption { padding-block:10px; }
+.dna-mobile-size { display:none; }
+.dna-motion { margin-right:auto; }
+@media(max-width:680px) {
+  .dna-live-viewport { width:var(--mobile-width); height:var(--mobile-height); }
+  .dna-desktop-size { display:none; }
+  .dna-mobile-size { display:inline; }
+}
+

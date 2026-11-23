@@ -1,0 +1,13 @@
+{
+  "tool": "Built-in image_gen",
+  "prompt": "Use case: precise-object-edit. Asset type: grayscale equirectangular cloud density map for a low-cost realtime 3D planet. Input image is the EDIT TARGET and cloud texture quality reference. Create a matching CALM WEATHER VERSION: remove BOTH recognizable spiral cyclones (the huge eye in the lower-left/middle and the smaller eye near upper-right), replacing their entire spiral structures with natural elongated broken cloud fronts, feathered wisps and loose scattered cloud banks. Absolutely NO cyclone eyes, hurricane spirals, circular whirlpools, concentric rings, or large vortex formations anywhere. Preserve the reference's realistic orbital cloud texture quality, fine turbulent edges, broad coherent weather fronts, contrast, overall density and black clear-sky regions. Keep about half the image clear black sky. Flat 2:1 rectangular full global equirectangular map, no sphere, pure white/gray cloud opacity on BLACK background, no surface, atmosphere, shadows or color, no text/border. Keep left and right edges compatible for seamless longitude wrapping. Sparse horizontally stretched polar detail. Must retain interesting legible shapes when downsampled to 512x256. Do not merely fade or blur the original storms: replace their shapes with non-spiraling fronts at equally good detail.",
+  "reference": "public/planets/agro/clouds.png",
+  "master": "docs/agro/clouds-calm-master.png",
+  "runtime": "public/planets/agro/cloud-weather.png",
+  "channels": {
+    "R": "Original cyclone map, byte-for-byte preserved",
+    "G": "Calm cloud map, seamless and opacity distribution matched",
+    "B": "Unused (0)",
+    "A": "Unused (255)"
+  }
+}

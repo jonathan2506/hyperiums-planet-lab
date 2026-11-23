@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-18",
+  "tool": "Built-in image_gen",
+  "reference": "public/references/planet-atlas/source.png",
+  "referenceEntries": [
+    "REF-02 Alderaan (primary)",
+    "REF-12 Endor",
+    "REF-25 Naboo"
+  ],
+  "prompt": "Use case: stylized-concept.\nAsset type: production unlit surface albedo map for a realtime 3D planet, a new alternative to an existing very yellow-green Agro map.\nReference image: the attached planet reference atlas is STYLE REFERENCE ONLY. Use ONLY Alderaan (first row second globe) as the principal direction, supported by Endor (second row far right) and Naboo (fifth row second globe). Ignore all other planets and all lettering.\nPrimary request: generate a flat 2:1 equirectangular world texture, 2048 by 1024, full-bleed rectangular map, NOT a globe or a collage. Fictional geography of a lush temperate garden world: restrained deep emerald and blue-green forests, sage and moss-green lowlands, intricate broad branching valleys and long subdued gray-green mountain chains, scattered soft olive grasslands. Natural satellite albedo, detailed terrain but no harsh shaded relief. Distinctly more natural, cooler and less yellow/neon than a tropical fantasy map.\nIMPORTANT TECHNICAL REQUIREMENT: paint continuous LAND over the WHOLE map, including low-elevation basin floors. NO blue oceans or lakes baked into this image. The game will flood these green lowland basins with its separate adjustable water layer; an all-land albedo lets us set any water amount. Compose large dark forested lowland drainage basins bounded by brighter sage foothills and grey-green higher mountain chains, believable large-scale geography and coherent regional structure, not uniform speckled noise or camouflage. Keep brightness variation primarily geological/albedo rather than lighting. The input globes demonstrate the final color and realism, but their clouds and water must NOT be copied into the land albedo.\nConstraints: perfectly even unlit diffuse color, no shadows, no sunlight direction, no nightside, no atmosphere, no blue/cyan fringes, no clouds or white haze, no cities or artificial lights, no text, no labels, no frame, no snow or polar ice (separate runtime layer). Never use Earth continent outlines. Seamless matching left/right longitude edges. Quiet horizontally stretched polar rows appropriate for sphere wrapping. Fine topographic/forest variation readable after downsampling to 512x256. Opaque background.",
+  "master": "docs/agro/surface-alderaan-master.png",
+  "runtime": "public/planets/agro/surface-alderaan.png",
+  "preparation": "scripts/prepare-agro-garden.mjs; 512×256 RGB resampling, seamless boundaries, alpha elevation ranked by spherical area."
+}

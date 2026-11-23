@@ -1,0 +1,10 @@
+{
+  "date": "2026-11-18",
+  "tool": "Built-in image_gen",
+  "editTarget": "docs/agro/surface-alderaan-master.png",
+  "prompt": "Use case: precise-object-edit.\nEdit target: attached equirectangular land-albedo texture for the Alderaan-inspired Agro planet.\nKeep the existing large-scale geography, exact ridge and valley locations, forest structure, flat 2:1 mapping, and longitude/pole arrangement.\nRequested changes: Make the existing mountain chains much more legible from orbit: brighter pale warm-gray exposed rock along summits and branching ridge crests, sharper rocky strata and clear contrast against forested foothills. Add coherent sandy yellow, golden ochre and warm tan desert/steppe regions in selected foothill plateaus and interior plains, covering about 15–20% of the map, with natural gradual transitions through dry golden grasslands to green forests. Distribute a few broad dry regions across both halves of the map so they are visible as the globe rotates. Do not simply tint the whole image yellow. Keep the majority lush green/emerald. Summits should read as rock, not white clouds or massive snow fields. Stronger natural terrain contrast and clear regional color variation, detailed but readable when downsampled to 512x256.\nTechnical invariants: full-bleed flat equirectangular all-land albedo, no globe, NO baked water or blue lakes, no clouds, atmosphere, city lights, directional illumination, cast shadows, labels or borders. No raised 3D render. Preserve seamless longitude borders and quiet horizontally stretched pole rows. Opaque output, 2:1 aspect ratio, high resolution.",
+  "master": "docs/agro/surface-alderaan-mountains-master.png",
+  "runtime": "public/planets/agro/surface-alderaan.png",
+  "preservedElevation": "docs/agro/surface-alderaan-elevation.png",
+  "preparation": "Resize revised albedo to 512×256; scripts/prepare-agro-garden.mjs with preserved elevation as second argument. Existing water geography remains byte-identical."
+}

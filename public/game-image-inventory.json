@@ -1,0 +1,257 @@
+{
+  "inspectedAt": "2026-11-17",
+  "site": "https://reborn.hyperiums.com/game",
+  "units": "CSS pixels; PNG source dimensions are raster pixels",
+  "notes": [
+    "All lab gallery previews are still PNGs, including snapshots of animated game contexts.",
+    "Game static avatars render once at max(2 \u00d7 CSS size, 80), then use a circular object-cover image.",
+    "Animated means WebGL rotation when enabled and visible. The Static planets account preference disables rotation; it does not turn the viewer into a PNG.",
+    "Large dimensions are measured inner canvases, not universal responsive sizes. Lab exports for these use 2\u00d7 sampling.",
+    "The lab previews its new materials and fitted camera, not the original game shader or account planets.",
+    "Galaxy/fleet map nodes are diagram circles, not planet artwork. Production/race/unit icons are outside this inventory."
+  ],
+  "sources": {
+    "avatar": {
+      "url": "https://reborn.hyperiums.com/_next/static/chunks/2300-b0fd4a12c9c466dd.js",
+      "sha256": "56efa90f762c080bf53d2652bc6d95f6f624d53ba122c3df7209a1855632580f"
+    },
+    "layout": {
+      "url": "https://reborn.hyperiums.com/_next/static/chunks/app/game/layout-fab886915190fd0d.js",
+      "sha256": "06f176116dc4c114cb12d23b2954ea44eb31fa035492a7a3e5ef0ff24294bbf9"
+    },
+    "dashboard": {
+      "url": "https://reborn.hyperiums.com/_next/static/chunks/app/game/page-64ba37cbaf956950.js",
+      "sha256": "69ebfe3267c72e114c581bacf6860814f84fe0de5645ac45d37362abedf35f16"
+    },
+    "fleets": {
+      "url": "https://reborn.hyperiums.com/_next/static/chunks/app/game/fleets/page-b663634fe18a92c0.js",
+      "sha256": "40481681240f6190562a7a49c324fc9a2ffdc1a70a1b8cd510a4dd3439adf3ec"
+    },
+    "viewer": {
+      "url": "https://reborn.hyperiums.com/_next/static/chunks/4857-92774b8643e123a2.js",
+      "sha256": "07466aa912e54f87b8c29853257e3d43d9ad6682be809bdef824008780cb16e0"
+    },
+    "transit": {
+      "url": "https://reborn.hyperiums.com/_next/static/chunks/9276-9e12edd466c08894.js",
+      "sha256": "adbadbe5eae0e273a88b2056cb51a7db5d4fc9ffe21425f1952ee5899b92ad4a"
+    },
+    "alliances": {
+      "url": "https://reborn.hyperiums.com/_next/static/chunks/8977-aa8dd71056ac6ba3.js",
+      "sha256": "6b61f024157abfca9ce2c74a49392507bce299da2ef49983704deb9125f57a48"
+    },
+    "applications": {
+      "url": "https://reborn.hyperiums.com/_next/static/chunks/app/game/alliances/page-3592c65fa7c1e50c.js",
+      "sha256": "43265856030135c5fab85ec89a223ca74f64bb27287ab37bba4934fc72f40caa"
+    },
+    "reports": {
+      "url": "https://reborn.hyperiums.com/_next/static/chunks/app/game/events/page-966f5a5323225135.js",
+      "sha256": "02fc2ae0bed4ccc9154d334d04bc0b1d3473871c921d013fbc84e19da9999072"
+    },
+    "infiltration": {
+      "url": "https://reborn.hyperiums.com/_next/static/chunks/app/game/infiltration/page-a6ead743fe286545.js",
+      "sha256": "7adbd84e14399aee2d97f008c47beb24354425a860845eaac527e482891b49f6"
+    },
+    "detail": {
+      "url": "https://reborn.hyperiums.com/_next/static/chunks/app/game/planets/%5Bid%5D/page-ac536d6d91e68445.js",
+      "sha256": "c1965c7c5c6a0645981b89aa2bb983795ac2aff8bd8343f8a8673009748729f2"
+    }
+  },
+  "items": [
+    {
+      "id": "my-planets",
+      "label": "My planets menu",
+      "width": 14,
+      "height": 14,
+      "sourceWidth": 80,
+      "sourceHeight": 80,
+      "animated": false,
+      "circular": true,
+      "uniform": true,
+      "evidence": "measured",
+      "source": "layout",
+      "note": "All pages \u00b7 sidebar. Uniform planet display size; circular crop."
+    },
+    {
+      "id": "transit",
+      "label": "Fleet route progress",
+      "width": 22,
+      "height": 22,
+      "sourceWidth": 80,
+      "sourceHeight": 80,
+      "animated": false,
+      "circular": true,
+      "uniform": false,
+      "evidence": "source",
+      "source": "transit",
+      "note": "Current planet along a fleet route."
+    },
+    {
+      "id": "membership",
+      "label": "Alliance membership",
+      "width": 24,
+      "height": 24,
+      "sourceWidth": 80,
+      "sourceHeight": 80,
+      "animated": false,
+      "circular": true,
+      "uniform": false,
+      "evidence": "measured",
+      "source": "alliances",
+      "note": "Your planets in the Membership section."
+    },
+    {
+      "id": "review-applications",
+      "label": "Alliance application review",
+      "width": 26,
+      "height": 26,
+      "sourceWidth": 80,
+      "sourceHeight": 80,
+      "animated": false,
+      "circular": true,
+      "uniform": false,
+      "evidence": "source",
+      "source": "alliances",
+      "note": "Incoming applications; only present for eligible alliance reviewers."
+    },
+    {
+      "id": "migration-compact",
+      "label": "Compact migration",
+      "width": 28,
+      "height": 28,
+      "sourceWidth": 80,
+      "sourceHeight": 80,
+      "animated": false,
+      "circular": true,
+      "uniform": false,
+      "evidence": "source",
+      "source": "dashboard",
+      "note": "Compact population migration card on dashboard / planet views."
+    },
+    {
+      "id": "my-applications",
+      "label": "My pending applications",
+      "width": 36,
+      "height": 36,
+      "sourceWidth": 80,
+      "sourceHeight": 80,
+      "animated": false,
+      "circular": true,
+      "uniform": false,
+      "evidence": "source",
+      "source": "applications",
+      "note": "Outgoing alliance applications."
+    },
+    {
+      "id": "fleet-overview",
+      "label": "Fleet overview / known coordinates",
+      "width": 40,
+      "height": 40,
+      "sourceWidth": 80,
+      "sourceHeight": 80,
+      "animated": false,
+      "circular": true,
+      "uniform": false,
+      "evidence": "measured",
+      "source": "fleets",
+      "note": "Fleet and army power bars measured; known-coordinate cards source-verified (list empty)."
+    },
+    {
+      "id": "reports",
+      "label": "Reports / migration",
+      "width": 44,
+      "height": 44,
+      "sourceWidth": 88,
+      "sourceHeight": 88,
+      "animated": false,
+      "circular": true,
+      "uniform": false,
+      "evidence": "measured",
+      "source": "reports",
+      "note": "Report thumbnails measured; expanded migration cards source-verified."
+    },
+    {
+      "id": "fleet-endpoints",
+      "label": "Fleet origin / destination",
+      "width": 52,
+      "height": 52,
+      "sourceWidth": 104,
+      "sourceHeight": 104,
+      "animated": false,
+      "circular": true,
+      "uniform": false,
+      "evidence": "source",
+      "source": "viewer",
+      "note": "Fleet movement cards; no active movements in inspected account."
+    },
+    {
+      "id": "controlled",
+      "label": "Controlled / foreign planets",
+      "width": 80,
+      "height": 80,
+      "sourceWidth": 160,
+      "sourceHeight": 160,
+      "animated": false,
+      "circular": true,
+      "uniform": false,
+      "evidence": "measured",
+      "source": "fleets",
+      "note": "Controlled cards measured; foreign cards source-verified (list empty)."
+    },
+    {
+      "id": "vertical",
+      "label": "Dashboard / network / infiltration",
+      "width": 119,
+      "height": 111,
+      "sourceWidth": 238,
+      "sourceHeight": 222,
+      "animated": true,
+      "circular": false,
+      "uniform": false,
+      "evidence": "measured",
+      "source": "viewer",
+      "note": "120 \u00d7 112 outer CSS frame; measured 119 \u00d7 111 canvas at the existing browser zoom. Shared vertical preset."
+    },
+    {
+      "id": "map-panel",
+      "label": "Galaxy map selected planet",
+      "width": 350,
+      "height": 143,
+      "sourceWidth": 700,
+      "sourceHeight": 286,
+      "animated": true,
+      "circular": false,
+      "uniform": false,
+      "evidence": "measured",
+      "source": "viewer",
+      "note": "Full-width \u00d7 144 outer height in a 384 px side panel; measured 350 \u00d7 143 canvas. Width depends on layout."
+    },
+    {
+      "id": "planet-detail",
+      "label": "Planet detail \u00b7 desktop",
+      "width": 477,
+      "height": 287,
+      "sourceWidth": 954,
+      "sourceHeight": 574,
+      "animated": true,
+      "circular": false,
+      "uniform": false,
+      "evidence": "measured",
+      "source": "detail",
+      "note": "Responsive width \u00d7 288 outer height; measured 477 \u00d7 287 canvas at the maximum content width."
+    },
+    {
+      "id": "planet-mobile",
+      "label": "Planet detail \u00b7 mobile sample",
+      "width": 104,
+      "height": 137,
+      "sourceWidth": 208,
+      "sourceHeight": 274,
+      "animated": true,
+      "circular": false,
+      "uniform": false,
+      "evidence": "measured",
+      "source": "detail",
+      "note": "Measured at a 390 \u00d7 844 viewport. The 30%-width image column stretched to 137 px inner height in this page; not a universal square."
+    }
+  ]
+}

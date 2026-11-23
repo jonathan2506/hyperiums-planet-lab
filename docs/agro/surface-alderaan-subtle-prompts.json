@@ -1,0 +1,10 @@
+{
+  "date": "2026-11-18",
+  "tool": "Built-in image_gen",
+  "editTarget": "docs/agro/surface-alderaan-mountains-master.png",
+  "styleReference": "docs/agro/surface-alderaan-master.png",
+  "master": "docs/agro/surface-alderaan-subtle-master.png",
+  "runtime": "public/planets/agro/surface-alderaan.png",
+  "preservedElevation": "docs/agro/surface-alderaan-elevation.png",
+  "preparation": "512×256 RGB resampling and seam/pole continuity via scripts/prepare-agro-garden.mjs; existing elevation supplied as second argument."
+}

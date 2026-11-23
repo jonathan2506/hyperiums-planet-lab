@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-17",
+  "tool": "Built-in image_gen",
+  "reference": "docs/concepts/2026-11-16/agro-v3-288.png",
+  "prompts": {
+    "surface": "Use case: stylized-concept. Production texture asset for a low-cost realtime 3D planet. Attached globe is a COLOR AND NATURAL SURFACE reference only. Create a flat rectangular 2:1 EQUIRECTANGULAR global surface ALBEDO texture, edge-to-edge, full world, no sphere, no perspective, no labels, no border. Fictional geography, NOT Earth continents. Roughly 55% lush emerald and yellow-green continental land, 45% deep cobalt/teal ocean with narrow turquoise shelves. Broad sinuous continent outlines with bays, small islands and interior lakes. Plausible smooth orbital surface: subtle varied forest and dry grassy regions, natural large-scale flowing variation, no visible raised mountains or harsh relief, no geometric/cellular camouflage patterns. Pure unlit diffuse color: evenly lit everywhere, no directional shading, no cast shadows, no night side, NO CITIES, NO EMISSION, NO CLOUDS, NO ATMOSPHERE, NO ICE (these are separate runtime layers). Land must be distinctly greener and brighter than dark blue oceans so we can derive a water mask. Avoid near-black land. Longitude edges must join seamlessly, same ocean color on left/right borders. Near north/south poles keep quiet low detail and horizontally stretched cartographic topology. Rich saturated greens and blue/teal water like the reference, realistic satellite albedo style without fine topography. Readable broad forms at final 512x256 resolution.",
+    "clouds": "Use case: stylized-concept. Production grayscale cloud-opacity texture map for wrapping a sphere. Generate a flat rectangular 2:1 EQUIRECTANGULAR global weather map, edge-to-edge black background, not a globe, no lighting, no text. WHITE denotes dense cloud, GRAY thin cloud, BLACK clear sky. About 55% clear black sky and 45% cloud. One magnificent large realistic spiral hurricane centered at longitude near middle-left and latitude slightly south of equator, visible black eye, broad sweeping spiral arms; second smaller cyclone in opposite hemisphere upper-right. Other broad coherent diagonal atmospheric fronts and filaments with natural turbulent breakup. Clouds should feel like orbital satellite weather, cohesive layered structures and feathered wisps, not generic smoke blobs or repeated cotton balls. Major storms should remain legible when map reduced to 512x256. Keep clear gaps; clean monochrome only, no surface beneath, no oceans, no land, no gray background haze. Seamless longitude edges; sparse stretched cloud at polar borders for equirectangular projection. No rendered shadows baked into image: density/opacity only. Reference attached globe demonstrates the desired large spiral cloud character, but output ONLY flat grayscale weather coverage."
+  },
+  "masters": {
+    "surface": "/home/kenji/.codex/generated_images/01a1e3ba-a611-7201-8214-3de9bd13a288/exec-1577acb8-037a-4548-afb8-5a25cc09f2c8.png",
+    "clouds": "/home/kenji/.codex/generated_images/01a1e3ba-a611-7201-8214-3de9bd13a288/exec-8c3dfd5a-a575-4e1a-8397-d31c5f052918.png"
+  },
+  "runtimeMaps": [
+    "public/planets/agro/surface.png",
+    "public/planets/agro/clouds.png",
+    "public/planets/agro/settlements.png"
+  ],
+  "processing": "ImageMagick 512x256 resampling; scripts/prepare-agro-assets.mjs derives and packs masks, generates deterministic settlement fields, and enforces edge/pole continuity. Sunlight, clouds, emission and ice are not baked into the RGB surface."
+}

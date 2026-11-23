@@ -1,0 +1,844 @@
+{
+  "title": "Planet reference archive",
+  "version": 1,
+  "source": {
+    "image": "/references/planet-atlas/source.png",
+    "originalFilename": "codex-clipboard-3674ef28-2bfd-4398-b597-94d26926e3d6.png",
+    "width": 1810,
+    "height": 2048,
+    "coordinateWidth": 1498,
+    "coordinateHeight": 1696,
+    "sha256": "394ceb8aa6c148faca1b5d0a6ed5690538cf878e0453dfc34a3cf667ced7d733",
+    "origin": "User-provided collage, 2026-11-17. Original creator and license not supplied.",
+    "notes": "Labels are transcribed from the image, including its spellings. Categories, palette swatches and design suggestions are visual interpretations, not lore or measured surface data. Swatches are approximate art-direction colors. Crops are viewport windows into the unmodified source; original text remains visible."
+  },
+  "planets": [
+    {
+      "id": "REF-01",
+      "name": "Ahch-To",
+      "sourceLabel": "Ahch-To",
+      "rect": [
+        0,
+        0,
+        269,
+        260
+      ],
+      "family": "Oceanic",
+      "suggestedUse": "Agro",
+      "tags": [
+        "slate",
+        "cloudy",
+        "muted"
+      ],
+      "palette": [
+        "#303b42",
+        "#697b80",
+        "#c2ccc9"
+      ],
+      "observation": "Muted slate surface with broken pale cloud patches and a soft highlight.",
+      "borrow": "Keep saturation low; use uneven cloud gaps and a restrained pale rim."
+    },
+    {
+      "id": "REF-02",
+      "name": "Alderaan",
+      "sourceLabel": "Alderaan",
+      "rect": [
+        270,
+        0,
+        265,
+        252
+      ],
+      "family": "Terrestrial",
+      "suggestedUse": "Agro",
+      "tags": [
+        "blue",
+        "green",
+        "cloudy"
+      ],
+      "palette": [
+        "#185c87",
+        "#29735b",
+        "#e2ebe2"
+      ],
+      "observation": "Blue oceans, green land and bright broken clouds; a clear cyan edge.",
+      "borrow": "Separate ocean, land and cloud values; let the blue atmosphere outline the silhouette."
+    },
+    {
+      "id": "REF-03",
+      "name": "Illum",
+      "sourceLabel": "Illum",
+      "rect": [
+        536,
+        0,
+        264,
+        260
+      ],
+      "family": "Ice & cloud",
+      "suggestedUse": "Agro",
+      "tags": [
+        "white",
+        "storm",
+        "ice"
+      ],
+      "palette": [
+        "#454952",
+        "#90969c",
+        "#e5e5d5"
+      ],
+      "observation": "Pale grey globe with a large curled storm and a dark lower hemisphere.",
+      "borrow": "Use a single readable storm curl and broad icy values rather than uniform white."
+    },
+    {
+      "id": "REF-04",
+      "name": "Bespin",
+      "sourceLabel": "Bespin",
+      "rect": [
+        801,
+        0,
+        239,
+        260
+      ],
+      "family": "Banded",
+      "suggestedUse": "Minero",
+      "tags": [
+        "orange",
+        "bands",
+        "warm"
+      ],
+      "palette": [
+        "#98472a",
+        "#db793c",
+        "#f5ba7f"
+      ],
+      "observation": "Peach and burnt-orange diagonal bands with a soft dark edge.",
+      "borrow": "Borrow broad warm color bands and gentle transitions; a banded surface asset would be needed."
+    },
+    {
+      "id": "REF-05",
+      "name": "Christophsis",
+      "sourceLabel": "Christophsis",
+      "rect": [
+        1041,
+        0,
+        239,
+        237
+      ],
+      "family": "Luminous",
+      "suggestedUse": "Techno",
+      "tags": [
+        "teal",
+        "cyan",
+        "veins"
+      ],
+      "palette": [
+        "#073b57",
+        "#087b8c",
+        "#00ddc6"
+      ],
+      "observation": "Dark blue globe with a vivid turquoise cap and fine branching lines.",
+      "borrow": "Concentrate cyan light in one region; keep most of the surface dark and the linework sparse."
+    },
+    {
+      "id": "REF-06",
+      "name": "Corelia",
+      "sourceLabel": "Corelia",
+      "rect": [
+        1281,
+        0,
+        217,
+        240
+      ],
+      "family": "Terrestrial",
+      "suggestedUse": "Techno",
+      "tags": [
+        "blue",
+        "brown",
+        "cloudy",
+        "glow"
+      ],
+      "palette": [
+        "#263c50",
+        "#877d6d",
+        "#d9e7e8"
+      ],
+      "observation": "Blue-white upper hemisphere over mottled brown terrain, with a small orange accent below.",
+      "borrow": "Combine cool cloud layers with a localized warm emission accent; avoid evenly distributed glow."
+    },
+    {
+      "id": "REF-07",
+      "name": "Coruscant",
+      "sourceLabel": "Coruscant",
+      "rect": [
+        0,
+        261,
+        292,
+        267
+      ],
+      "family": "Luminous",
+      "suggestedUse": "Techno",
+      "tags": [
+        "orange",
+        "networks",
+        "dark"
+      ],
+      "palette": [
+        "#292638",
+        "#775151",
+        "#e99a72"
+      ],
+      "observation": "Dense orange web-like illumination across a dark violet-grey globe.",
+      "borrow": "Use connected light networks of varying density and brightness over a quiet dark surface."
+    },
+    {
+      "id": "REF-08",
+      "name": "Crait",
+      "sourceLabel": "Crait",
+      "rect": [
+        293,
+        261,
+        243,
+        245
+      ],
+      "family": "Ice & cloud",
+      "suggestedUse": "Minero",
+      "tags": [
+        "white",
+        "cyan",
+        "crescent"
+      ],
+      "palette": [
+        "#192b40",
+        "#8fa9b2",
+        "#e1e5dc"
+      ],
+      "observation": "Chalky pale surface meets a strong diagonal night side and a fine cyan limb.",
+      "borrow": "Use a sharp readable terminator, subtle mineral noise and a very thin cool atmosphere."
+    },
+    {
+      "id": "REF-09",
+      "name": "Dagobah",
+      "sourceLabel": "Dagobah",
+      "rect": [
+        537,
+        262,
+        261,
+        244
+      ],
+      "family": "Terrestrial",
+      "suggestedUse": "Agro",
+      "tags": [
+        "green",
+        "grey",
+        "cloudy"
+      ],
+      "palette": [
+        "#293b36",
+        "#5d7566",
+        "#a8b9b0"
+      ],
+      "observation": "Desaturated green-grey terrain partially veiled by broken white-grey clouds.",
+      "borrow": "Reduce land saturation and cloud contrast for a damp, subdued world."
+    },
+    {
+      "id": "REF-10",
+      "name": "Dathomir",
+      "sourceLabel": "Dathomir",
+      "rect": [
+        799,
+        276,
+        231,
+        233
+      ],
+      "family": "Mineral",
+      "suggestedUse": "Minero",
+      "tags": [
+        "red",
+        "maroon",
+        "pale"
+      ],
+      "palette": [
+        "#631f2c",
+        "#ca5659",
+        "#efb2a5"
+      ],
+      "observation": "Coral-red globe with dark maroon patches and pale streaks.",
+      "borrow": "Make the mineral palette strongly red, with a few large dark basins and bright pale deposits."
+    },
+    {
+      "id": "REF-11",
+      "name": "Eadu",
+      "sourceLabel": "Eadu",
+      "rect": [
+        1031,
+        251,
+        245,
+        257
+      ],
+      "family": "Shadow",
+      "suggestedUse": "Agro",
+      "tags": [
+        "dark",
+        "blue",
+        "crescent"
+      ],
+      "palette": [
+        "#0b1520",
+        "#1c3851",
+        "#93c9df"
+      ],
+      "observation": "Almost black hemisphere above a luminous blue lower crescent.",
+      "borrow": "Let lighting define the world: a thin blue crescent and just-visible texture in shadow."
+    },
+    {
+      "id": "REF-12",
+      "name": "Endor",
+      "sourceLabel": "Endor",
+      "rect": [
+        1277,
+        251,
+        221,
+        257
+      ],
+      "family": "Terrestrial",
+      "suggestedUse": "Agro",
+      "tags": [
+        "green",
+        "cyan",
+        "cloudy"
+      ],
+      "palette": [
+        "#176e60",
+        "#59b3b7",
+        "#e2eee3"
+      ],
+      "observation": "Turquoise-green surface with energetic bright white cloud ribbons.",
+      "borrow": "Increase cloud structure and contrast while leaving saturated green openings visible."
+    },
+    {
+      "id": "REF-13",
+      "name": "Exegol",
+      "sourceLabel": "Exegol",
+      "rect": [
+        15,
+        515,
+        267,
+        270
+      ],
+      "family": "Shadow",
+      "suggestedUse": "Techno",
+      "tags": [
+        "dark",
+        "grey",
+        "rim"
+      ],
+      "palette": [
+        "#141b21",
+        "#35454d",
+        "#a5b7c0"
+      ],
+      "observation": "Nearly black disc with an understated silver-blue rim on the right.",
+      "borrow": "Use a restrained rim and low-contrast surface; preserve enough silhouette to read at small sizes."
+    },
+    {
+      "id": "REF-14",
+      "name": "Felucia",
+      "sourceLabel": "Felucia",
+      "rect": [
+        299,
+        529,
+        244,
+        255
+      ],
+      "family": "Terrestrial",
+      "suggestedUse": "Agro",
+      "tags": [
+        "yellow",
+        "olive",
+        "storm"
+      ],
+      "palette": [
+        "#605737",
+        "#b5a35d",
+        "#ece0a2"
+      ],
+      "observation": "Ochre-olive globe with broad golden shapes and a cream storm curl.",
+      "borrow": "Shift vegetation toward yellow-olive; use one oversized cream swirl as the focal point."
+    },
+    {
+      "id": "REF-15",
+      "name": "Hoth",
+      "sourceLabel": "Hoth",
+      "rect": [
+        567,
+        521,
+        224,
+        255
+      ],
+      "family": "Ice & cloud",
+      "suggestedUse": "Agro",
+      "tags": [
+        "white",
+        "ice",
+        "blue"
+      ],
+      "palette": [
+        "#69858c",
+        "#b2c6ca",
+        "#f1f4ef"
+      ],
+      "observation": "Bright icy globe with small blue-grey surface breaks and a darker lower limb.",
+      "borrow": "Keep broad snow-white regions with sparse cool fissures; maintain shading so ice retains volume."
+    },
+    {
+      "id": "REF-16",
+      "name": "Jakku",
+      "sourceLabel": "Jakku",
+      "rect": [
+        806,
+        521,
+        221,
+        255
+      ],
+      "family": "Mineral",
+      "suggestedUse": "Minero",
+      "tags": [
+        "sand",
+        "pink",
+        "terminator"
+      ],
+      "palette": [
+        "#282630",
+        "#8d767b",
+        "#e8c3b6"
+      ],
+      "observation": "Quiet dusty pink sphere split by a nearly vertical day-night boundary.",
+      "borrow": "Use low-detail warm terrain and a strong lighting division; make the silhouette do the work."
+    },
+    {
+      "id": "REF-17",
+      "name": "Jedha",
+      "sourceLabel": "Jedha",
+      "rect": [
+        1038,
+        518,
+        238,
+        261
+      ],
+      "family": "Mineral",
+      "suggestedUse": "Minero",
+      "tags": [
+        "peach",
+        "slate",
+        "mottled"
+      ],
+      "palette": [
+        "#626678",
+        "#bb8e85",
+        "#e3b89c"
+      ],
+      "observation": "Peach terrain broken by cool slate patches with a subtle pale edge.",
+      "borrow": "Contrast warm mineral fields with cool broad basins; keep fine detail secondary."
+    },
+    {
+      "id": "REF-18",
+      "name": "Kamino",
+      "sourceLabel": "Kamino",
+      "rect": [
+        1285,
+        537,
+        207,
+        241
+      ],
+      "family": "Oceanic",
+      "suggestedUse": "Agro",
+      "tags": [
+        "teal",
+        "dark",
+        "rim"
+      ],
+      "palette": [
+        "#052b37",
+        "#1e545d",
+        "#3cd1df"
+      ],
+      "observation": "Deep teal sphere with a bright upper-left cyan rim and a muted cloudy band.",
+      "borrow": "Pair dark oceans with a narrow bright rim; use a single subdued cloud belt."
+    },
+    {
+      "id": "REF-19",
+      "name": "Kessel",
+      "sourceLabel": "Kessel",
+      "rect": [
+        12,
+        790,
+        276,
+        242
+      ],
+      "family": "Mineral",
+      "suggestedUse": "Minero",
+      "tags": [
+        "ochre",
+        "rust",
+        "dark"
+      ],
+      "palette": [
+        "#352d23",
+        "#a06e33",
+        "#dab447"
+      ],
+      "observation": "Mottled ochre and rust terrain, strongly shaded on the left.",
+      "borrow": "Use warm mineral clusters at several scales and an uneven dark hemisphere."
+    },
+    {
+      "id": "REF-20",
+      "name": "Lothal",
+      "sourceLabel": "Lothal",
+      "rect": [
+        302,
+        782,
+        239,
+        246
+      ],
+      "family": "Terrestrial",
+      "suggestedUse": "Agro",
+      "tags": [
+        "ochre",
+        "blue",
+        "continents"
+      ],
+      "palette": [
+        "#447694",
+        "#a48b54",
+        "#c9d1d5"
+      ],
+      "observation": "Large ochre landmasses around distinct blue inland-looking shapes, with pale cloud cover.",
+      "borrow": "Design a few memorable continent silhouettes; use clear land-water separation and light clouds."
+    },
+    {
+      "id": "REF-21",
+      "name": "Mandalore",
+      "sourceLabel": "Mandalore",
+      "rect": [
+        551,
+        779,
+        285,
+        254
+      ],
+      "family": "Mineral",
+      "suggestedUse": "Minero",
+      "tags": [
+        "olive",
+        "dust",
+        "muted"
+      ],
+      "palette": [
+        "#35372d",
+        "#77785c",
+        "#d3d3a5"
+      ],
+      "observation": "Muted olive-grey globe with a bright upper cap and subdued surface markings.",
+      "borrow": "Keep terrain subdued; create volume with a broad light cap and a gradual falloff."
+    },
+    {
+      "id": "REF-22",
+      "name": "Mon Cala",
+      "sourceLabel": "Mon Cala",
+      "rect": [
+        842,
+        778,
+        299,
+        280
+      ],
+      "family": "Oceanic",
+      "suggestedUse": "Agro",
+      "tags": [
+        "blue",
+        "white",
+        "storm"
+      ],
+      "palette": [
+        "#17536d",
+        "#59a3b8",
+        "#dfedef"
+      ],
+      "observation": "Rich blue sphere with bright white swirls and a prominent storm at upper right.",
+      "borrow": "Make ocean dominant and add one large storm with smaller broken cloud bands."
+    },
+    {
+      "id": "REF-23",
+      "name": "Mortis",
+      "sourceLabel": "Mortis",
+      "rect": [
+        1152,
+        777,
+        329,
+        281
+      ],
+      "family": "Mineral",
+      "suggestedUse": "Techno",
+      "tags": [
+        "gold",
+        "brown",
+        "blue",
+        "rim"
+      ],
+      "palette": [
+        "#3f3125",
+        "#a48447",
+        "#4c9bbd"
+      ],
+      "observation": "Gold-brown mottled terrain surrounded by a diffuse blue halo.",
+      "borrow": "Pair earthy terrain with a cool rim; keep atmospheric bloom modest in the small preview."
+    },
+    {
+      "id": "REF-24",
+      "name": "Mustafar",
+      "sourceLabel": "Mustafar",
+      "rect": [
+        10,
+        1035,
+        273,
+        287
+      ],
+      "family": "Volcanic",
+      "suggestedUse": "Minero",
+      "tags": [
+        "red",
+        "lava",
+        "black"
+      ],
+      "palette": [
+        "#220c12",
+        "#a91916",
+        "#f04b19"
+      ],
+      "observation": "Dark red crust with hot fissures and a vivid red-orange lower-right edge.",
+      "borrow": "Use mostly dark crust with a few connected molten fractures; emission needs a dedicated map."
+    },
+    {
+      "id": "REF-25",
+      "name": "Naboo",
+      "sourceLabel": "Naboo",
+      "rect": [
+        292,
+        1031,
+        250,
+        301
+      ],
+      "family": "Terrestrial",
+      "suggestedUse": "Agro",
+      "tags": [
+        "blue",
+        "green",
+        "cloudy"
+      ],
+      "palette": [
+        "#155070",
+        "#458678",
+        "#b1d2dd"
+      ],
+      "observation": "Deep blue and green terrain wrapped in soft pale cloud bands.",
+      "borrow": "Balance land and ocean; soften cloud edges and retain midtone detail on the darker side."
+    },
+    {
+      "id": "REF-26",
+      "name": "Rodia",
+      "sourceLabel": "Rodia",
+      "rect": [
+        556,
+        1056,
+        277,
+        281
+      ],
+      "family": "Terrestrial",
+      "suggestedUse": "Agro",
+      "tags": [
+        "green",
+        "cream",
+        "storm"
+      ],
+      "palette": [
+        "#17442f",
+        "#629549",
+        "#d1dda2"
+      ],
+      "observation": "Strong green globe with pale yellow-green clouds and a compact spiral near the bottom.",
+      "borrow": "Use a green-on-green palette with one distinct light spiral and large dark gaps."
+    },
+    {
+      "id": "REF-27",
+      "name": "Ryloth",
+      "sourceLabel": "Ryloth",
+      "rect": [
+        862,
+        1063,
+        266,
+        273
+      ],
+      "family": "Mineral",
+      "suggestedUse": "Minero",
+      "tags": [
+        "tan",
+        "brown",
+        "cloud-band"
+      ],
+      "palette": [
+        "#644c43",
+        "#b18663",
+        "#d8c2a5"
+      ],
+      "observation": "Tan mineral surface with a pale curved band sweeping around the lower hemisphere.",
+      "borrow": "Use a warm dry surface and a single sweeping pale dust or cloud band."
+    },
+    {
+      "id": "REF-28",
+      "name": "Scarif",
+      "sourceLabel": "Scarif",
+      "rect": [
+        1196,
+        1060,
+        272,
+        280
+      ],
+      "family": "Oceanic",
+      "suggestedUse": "Agro",
+      "tags": [
+        "cyan",
+        "blue",
+        "islands"
+      ],
+      "palette": [
+        "#14577e",
+        "#3ca2bf",
+        "#a7d5d6"
+      ],
+      "observation": "Bright blue-cyan world with small scattered greenish patches and a broad highlight.",
+      "borrow": "Favor ocean with small island-like interruptions and a concentrated soft reflection."
+    },
+    {
+      "id": "REF-29",
+      "name": "Sullust",
+      "sourceLabel": "Sullust",
+      "rect": [
+        21,
+        1361,
+        277,
+        328
+      ],
+      "family": "Volcanic",
+      "suggestedUse": "Minero",
+      "tags": [
+        "orange",
+        "lava",
+        "cracks"
+      ],
+      "palette": [
+        "#352d36",
+        "#b26d21",
+        "#ee9e2b"
+      ],
+      "observation": "Dark crust crossed by fine orange cracks and irregular warm molten areas.",
+      "borrow": "Vary crack width and molten patch size; leave enough unlit crust to preserve contrast."
+    },
+    {
+      "id": "REF-30",
+      "name": "Takonadona",
+      "sourceLabel": "Takonadona",
+      "rect": [
+        300,
+        1365,
+        268,
+        322
+      ],
+      "family": "Terrestrial",
+      "suggestedUse": "Agro",
+      "tags": [
+        "blue",
+        "green",
+        "speckled"
+      ],
+      "palette": [
+        "#183b5a",
+        "#598d94",
+        "#a1b78b"
+      ],
+      "observation": "Blue-green globe with dense small pale-green land-like markings and a dark right edge.",
+      "borrow": "Try finely fragmented geography, but test readability at 144 pixels before adding more detail."
+    },
+    {
+      "id": "REF-31",
+      "name": "Tatooine",
+      "sourceLabel": "Tatooine",
+      "rect": [
+        578,
+        1346,
+        269,
+        287
+      ],
+      "family": "Mineral",
+      "suggestedUse": "Minero",
+      "tags": [
+        "sand",
+        "ochre",
+        "cracks"
+      ],
+      "palette": [
+        "#69533a",
+        "#c49a60",
+        "#edcf9f"
+      ],
+      "observation": "Warm sandy globe with darker branching fractures and pale patchy highlights.",
+      "borrow": "Mix broad sand color fields with a few dark branching features and localized pale deposits."
+    },
+    {
+      "id": "REF-32",
+      "name": "Utapau",
+      "sourceLabel": "Utapau",
+      "rect": [
+        879,
+        1354,
+        256,
+        294
+      ],
+      "family": "Banded",
+      "suggestedUse": "Agro",
+      "tags": [
+        "lime",
+        "cream",
+        "swirls"
+      ],
+      "palette": [
+        "#6c9e56",
+        "#a9ce74",
+        "#dce2ae"
+      ],
+      "observation": "Lime-green globe with wide creamy curls and a large pale swirl near the top.",
+      "borrow": "Use broad flowing bands and restrained green values; a new swirled texture would be needed."
+    },
+    {
+      "id": "REF-33",
+      "name": "Yavin 4",
+      "sourceLabel": "Yavin 4",
+      "rect": [
+        1170,
+        1354,
+        299,
+        294
+      ],
+      "family": "Terrestrial",
+      "suggestedUse": "Agro",
+      "tags": [
+        "blue",
+        "green",
+        "haze"
+      ],
+      "palette": [
+        "#426c90",
+        "#8bb5b5",
+        "#dce8e6"
+      ],
+      "observation": "Pale blue-green surface with small dark-blue openings and a bright hazy upper cap.",
+      "borrow": "Lighten the overall palette, soften clouds and keep a few dark openings for contrast."
+    }
+  ]
+}
