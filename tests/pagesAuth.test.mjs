@@ -10,8 +10,8 @@ test('all gallery and asset routes require the shared password', async () => {
   for (const path of ['/', '/?type=techno', '/assets/app.js', '/planets/agro/surface.png']) {
     for (const [secret, authorization, status] of [
       ['', '', 503], [password, '', 401], [password, 'Basic !!!', 401],
-      [password, auth('planet:wrong'), 401], [password, auth('other:' + password), 401],
-      [password, auth('planet:' + password), 200],
+      [password, auth('reborn:wrong'), 401], [password, auth('planet:' + password), 401],
+      [password, auth('reborn:' + password), 200],
     ]) {
       let served = false;
       const response = await onRequest({

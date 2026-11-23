@@ -27,7 +27,7 @@ export async function onRequest({ request, env, next }) {
     return challenge();
   }
 
-  const [actual, expected] = await Promise.all([digest(credentials), digest('planet:' + env.GALLERY_PASSWORD)]);
+  const [actual, expected] = await Promise.all([digest(credentials), digest('reborn:' + env.GALLERY_PASSWORD)]);
   let difference = 0;
   for (let i = 0; i < expected.length; i++) difference |= actual[i] ^ expected[i];
   if (difference !== 0) return challenge();
